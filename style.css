@@ -1,13 +1,13 @@
 /* Warna dan ukuran dasar. Ubah di sini agar seluruh halaman ikut berubah. */
 :root {
   --warna-utama: #1d4ed8;
-  --warna-latar: #dbeafe;
+  --warna-latar: #bfdbfe;
   --warna-teks: #1c2b27;
   --warna-garis: #d5ddd9;
 }
 * { box-sizing: border-box; }
 body { margin: 0; font-family: system-ui, "Segoe UI", Arial, sans-serif; color: var(--warna-teks); background: var(--warna-latar); line-height: 1.5; }
-.kepala { background: var(--warna-utama); color: #fff; padding: 16px 20px; }
+.kepala { background: #eff6ff; border-bottom: 2px solid #1d4ed8; }
 .kepala h1 { margin: 0 0 4px; font-size: 1.35rem; }
 .kepala p { margin: 0; font-size: 0.95rem; }
 .kontrol { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; padding: 12px 20px; background: #fff; border-bottom: 1px solid var(--warna-garis); }
